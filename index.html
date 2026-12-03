@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07101d">
+  <title>NovaForge Voice — Talk to your agent. Hear what it found.</title>
+  <meta name="description" content="NovaForge Voice is a local-first voice interface for the AI models and coding agents you already use. Explore Chat, Flow, and Dictate.">
+  <meta property="og:title" content="NovaForge Voice — Talk to your agent">
+  <meta property="og:description" content="Speak a task, hear the answer, and keep working with the AI agent you already use.">
+  <meta property="og:image" content="/assets/novaforge-hero.png">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/launch-config.js"></script>
+  <script defer src="/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="/" aria-label="NovaForge Voice home"><img src="/assets/favicon.png" alt=""><span>NovaForge <span>Voice</span></span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" data-nav aria-label="Main navigation">
+        <a href="#product">Product</a><a href="#how-it-works">How it works</a><a href="/pricing.html">Services</a><a href="#faq">FAQ</a>
+        <a class="btn btn-outline" href="/download.html">Release status</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
+        <span class="release-pill"><span></span>Private launch preview</span>
+        <p class="eyebrow" style="margin:28px 0 0">A voice interface for the agents you already use</p>
+        <h1 id="hero-title">Talk to your agent.<br>Hear what it found.<br><span style="color:var(--cyan)">Keep going.</span></h1>
+        <p class="lead">NovaForge Voice turns a coding agent or AI model into a spoken conversation on your desktop. Ask for work, hear the update, answer the next question, and continue without losing the thread.</p>
+        <div class="button-row"><a class="btn btn-primary" href="#how-it-works">Explore how it works</a><a class="btn btn-outline" href="https://github.com/xBlackSmurfx008/novaforge-voice" target="_blank" rel="noopener noreferrer">View the source</a></div>
+        <p class="hero-status">The Mac development build is being prepared for public release. Your model, agent, or API provider may charge separately.</p>
+      </div>
+    </section>
+    <div class="trust-strip"><div class="shell trust-inner"><span class="trust-label">Built for your existing workflow</span><div class="trust-items"><span>Local speech</span><span>Bring your own model</span><span>Supported coding agents</span><span>Approval-based actions</span></div></div></div>
+
+    <section class="section" id="product">
+      <div class="shell">
+        <div class="section-head"><span class="eyebrow">One app, three ways to speak</span><h2>More than a voice chat window.</h2><p>Use a conversation for agent work, ask from any app, or dictate into the field under your cursor.</p></div>
+        <div class="mode-grid">
+          <article class="mode-card"><span class="mode-icon" aria-hidden="true">◉</span><h3>Chat</h3><p>Speak to a model or supported coding-agent CLI. Hear replies and permission questions while the plan, tool activity, and written transcript stay visible.</p></article>
+          <article class="mode-card"><span class="mode-icon" aria-hidden="true">✦</span><h3>Flow</h3><p>Open the assistant from another desktop app. Ask a question, hear an answer, or request a computer action with the required permissions and approval.</p></article>
+          <article class="mode-card"><span class="mode-icon" aria-hidden="true">⌁</span><h3>Dictate</h3><p>Focus a text box and speak. Your words appear at the cursor. Optional AI rewriting is available and starts off.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section demo-section" id="how-it-works">
+      <div class="shell demo-wrap">
+        <div><span class="eyebrow">See the rhythm</span><h2>One task leads to a real conversation.</h2><p class="muted">Choose a mode to see how a spoken request can move through the app. These short examples illustrate the workflow; they are not recorded customer sessions.</p>
+          <div class="demo-tabs" role="tablist" aria-label="Voice workflows"><button class="demo-tab" type="button" role="tab" data-demo="chat" aria-selected="true"><b>01</b> Chat with an agent</button><button class="demo-tab" type="button" role="tab" data-demo="flow" aria-selected="false"><b>02</b> Ask across apps</button><button class="demo-tab" type="button" role="tab" data-demo="dictate" aria-selected="false"><b>03</b> Dictate at the cursor</button></div>
+        </div>
+        <div class="demo-panel" data-demo-panel role="tabpanel" aria-label="Illustrative conversation"><div class="window-top"><i></i><i></i><i></i><strong>NovaForge Voice · illustrated flow</strong></div><span class="eyebrow" data-demo-eyebrow></span><h3 data-demo-title></h3><div class="transcript" data-demo-transcript></div><p class="demo-note" data-demo-note></p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell split">
+        <figure class="editorial"><img src="/assets/developer-speaking.png" alt="Illustration of a developer speaking while working at a laptop" loading="lazy"><figcaption>Illustrative image. App screens and outputs vary by setup.</figcaption></figure>
+        <div><span class="eyebrow">Your agent, your machine</span><h2>The work stays visible. The answer becomes audible.</h2><p class="lead">Ask a supported coding agent to inspect a project. Follow its plan and tool activity on screen, hear the update, and reply when it needs a decision.</p><p class="muted">NovaForge connects to an agent you already use under that agent’s own login and project folder. Its available actions depend on the agent and your permissions.</p><a class="btn btn-outline" href="https://github.com/xBlackSmurfx008/novaforge-voice/blob/main/docs/CHAT.md" target="_blank" rel="noopener noreferrer">Read the Chat guide</a></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="shell split">
+        <div><span class="eyebrow">A clear start</span><h2>From setup to first conversation.</h2><ol class="steps"><li><span><strong>Choose who answers.</strong>Connect a supported model provider or coding-agent CLI you already use.</span></li><li><span><strong>Choose how to talk.</strong>Use hands-free conversation or push to talk, then select a local speech engine and voice.</span></li><li><span><strong>Give one task.</strong>Speak, watch the transcript and agent activity, and hear the response.</span></li><li><span><strong>Stay in control.</strong>Share visuals when you choose, approve requested actions, and stop a computer action in the app.</span></li></ol></div>
+        <div class="privacy-band" style="display:block"><span class="eyebrow">Where your data goes</span><h3 style="font-size:1.8rem;margin-top:18px">Local speech. Explicit model choice.</h3><p>Speech recognition and synthesis run on your computer in the current desktop build. A remote model receives the conversation text and any camera or screen frames you choose to share. This local build sends no product analytics.</p><a class="btn btn-outline" style="margin-top:22px" href="/privacy.html">Read the privacy summary</a></div>
+      </div>
+    </section>
+
+    <section class="section offer-section" id="services">
+      <div class="shell"><div class="section-head"><span class="eyebrow">Guidance when you want it</span><h2>Pay for setup and expertise. Keep your model choice.</h2><p>NovaForge is open-source software. These proposed service packages cover implementation and teaching, not access to the code or third-party AI usage.</p></div>
+        <div class="offer-grid">
+          <article class="offer"><span class="eyebrow">Personal setup</span><h3>Get one working voice-agent workflow.</h3><div class="price">$499 <small>one time · proposed</small></div><p>A guided 90-minute remote setup for one supported Mac, one model or agent, and an approved task, followed by written notes.</p><ul><li>Microphone, speaker, and spoken replies</li><li>One real test conversation</li><li>Customer-owned account and device</li></ul><a class="btn btn-primary" data-launch-link="setup" data-active-label="Book personal setup" aria-disabled="true">Booking opens after release</a><p class="small">Provider fees and subscriptions are separate.</p></article>
+          <article class="offer featured"><span class="eyebrow">Live workshop</span><h3>Build the workflow together.</h3><div class="price">$399 <small>per seat · proposed</small></div><p>A four-hour hands-on class covering agent connection, spoken responses, approvals, and one reusable workflow.</p><ul><li>Up to 12 participants</li><li>Setup checklist and practice exercise</li><li>Dates and instructor to be announced</li></ul><a class="btn btn-amber" data-launch-link="workshop" data-active-label="Reserve a workshop seat" aria-disabled="true">Dates coming soon</a><p class="small">Ticketing opens when dates and terms are published.</p></article>
+          <article class="offer"><span class="eyebrow">Team pilot</span><h3>Test one approved workflow.</h3><div class="price">From $7,500 <small>scoped proposal</small></div><p>A proposed two-week pilot for up to five named users, one workflow, enablement sessions, tests, and a handoff packet.</p><ul><li>Written scope and success criteria</li><li>Access and privacy review before work</li><li>Private workshop option available</li></ul><a class="btn btn-outline" data-launch-link="pilot" data-active-label="Discuss a team pilot" aria-disabled="true">Inquiry link coming soon</a><p class="small">No instant purchase; final scope is agreed in writing.</p></article>
+        </div>
+        <p class="small" style="margin:20px 0 0">These are draft launch prices, shown for private review. No payments are accepted on this preview site.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq"><div class="shell faq"><span class="eyebrow">Straight answers</span><h2>Before you start talking.</h2>
+      <details><summary>Do I need another AI subscription?</summary><p>You bring a supported model, local model setup, or coding-agent account. Any provider subscription or API usage is separate from NovaForge setup and training services.</p></details>
+      <details><summary>Does everything stay on my computer?</summary><p>Speech processing runs locally in the current desktop build. If you choose a remote model, it receives the transcript and any camera or screen frames you choose to share. Model downloads also require a network connection.</p></details>
+      <details><summary>Can the agent change files or control apps?</summary><p>Supported coding agents may ask to run commands or edit files. NovaForge relays approval requests. Flow can control desktop apps when you grant operating-system and in-app permissions; it shows a stop control during actions.</p></details>
+      <details><summary>Can I listen to a long report?</summary><p>NovaForge can speak agent replies while keeping the written transcript available for review or export. The current product handles one conversation at a time; a queue that sequences reports from multiple agents is a future workflow, not a current feature.</p></details>
+      <details><summary>Is the app open source?</summary><p>Yes. NovaForge Voice is a modified Apache-2.0 distribution. Paid services cover guided setup, instruction, and scoped implementation. The source and required attribution are linked below.</p></details>
+      <details><summary>Can I download it today?</summary><p>The source is available for developers. A public, signed Mac installer is being prepared, and Windows and Linux packages still need platform testing. <a href="/download.html" style="color:var(--cyan);text-decoration:underline">See release status.</a></p></details>
+    </div></section>
+
+    <section class="closing"><div class="shell"><span class="eyebrow">Stay in the loop</span><h2>Make the next agent update a conversation.</h2><p>Explore the workflows and source now. Booking and public downloads will appear here when the release and delivery checks are complete.</p><div class="button-row"><a class="btn btn-primary" href="#how-it-works">Explore the workflows</a><a class="btn btn-outline" href="https://github.com/xBlackSmurfx008/novaforge-voice" target="_blank" rel="noopener noreferrer">Explore the source</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell"><div class="footer-grid"><div><a class="brand" href="/"><img src="/assets/favicon.png" alt=""><span>NovaForge <span>Voice</span></span></a><p class="small" style="max-width:300px;margin-top:18px">A local-first voice interface for the agents and models you already use.</p></div><div class="footer-links"><strong>Explore</strong><a href="#product">Product</a><a href="#how-it-works">How it works</a><a href="/pricing.html">Services and pricing</a><a href="/download.html">Release status</a></div><div class="footer-links"><strong>Information</strong><a href="/privacy.html">Privacy</a><a href="/terms.html">Service terms draft</a><a data-support-email>Support contact to be announced</a><a href="https://github.com/xBlackSmurfx008/novaforge-voice" target="_blank" rel="noopener noreferrer">Source repository</a><a href="https://github.com/xBlackSmurfx008/novaforge-voice/blob/main/NOTICE" target="_blank" rel="noopener noreferrer">Open-source attribution</a></div></div><div class="footer-bottom"><span>© <span data-year>2026</span> NovaForge Voice · Private preview</span><span>No payment or public installer is available through this preview.</span></div></div></footer>
+</body>
+</html>
