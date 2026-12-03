@@ -2,3 +2,4 @@
 .chrome-*/
 qa-*.png
 *.log
+.vercel
