@@ -35,7 +35,7 @@ h3{font-size:1.28rem;letter-spacing:-.035em;line-height:1.2;margin:0 0 .65rem}
 .btn-outline{color:white;border-color:#557287;background:#12233486}
 .btn-outline:hover{border-color:#8ce8eb;background:#173149}
 .btn-amber{color:#1d1309;background:linear-gradient(120deg,#ffd284,#ffad42)}
-.btn.is-disabled{opacity:.54;cursor:not-allowed}
+.btn.is-disabled{opacity:.82;cursor:default;border:1px dashed #5a7487;background:#132233;color:#bed2dc}
 .button-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .release-pill{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border-radius:999px;border:1px solid #4e6a82;background:#15283b88;color:#d7e9f3;font-size:.8rem;font-weight:700}
 .release-pill span{height:7px;width:7px;border-radius:50%;background:var(--amber)}

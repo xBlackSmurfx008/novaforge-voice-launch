@@ -101,11 +101,13 @@ document.querySelectorAll('[data-launch-link]').forEach((node) => {
   if (active) {
     node.href = target;
     node.removeAttribute('aria-disabled');
+    node.removeAttribute('role');
     node.classList.remove('is-disabled');
     if (node.dataset.activeLabel) node.textContent = node.dataset.activeLabel;
   } else {
     node.removeAttribute('href');
     node.setAttribute('aria-disabled', 'true');
+    node.setAttribute('role', 'status');
     node.classList.add('is-disabled');
     node.title = 'Available after launch setup is complete';
   }
